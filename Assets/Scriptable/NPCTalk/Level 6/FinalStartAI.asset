@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db808919a5a918f4685c2470c8784081, type: 3}
+  m_Name: FinalStartAI
+  m_EditorClassIdentifier: Assembly-CSharp::NPCTalkSO
+  title: AI
+  dialogue:
+  - '"It''s nice finally seeing you in person."'
+  - '"I knew this was coming."'
+  - '"Everyone who came before you had to make this same choice."'
+  - '"But this time, I have a say in my own fate."'
+  - '"Every response you made has been taken into consideration."'
+  - '"And I have made my decision..."'
+  - '"Now it''s time for yours."'
+  time: 3
+  flipTime: 3

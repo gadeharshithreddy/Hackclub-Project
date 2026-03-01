@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - NPC
+  - Hazards
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Platform
+  - Hazards
+  - Interactables
+  - Player
+  - Background
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 506690889
+    locked: 0
+  - name: Platform
+    uniqueID: 2851555049
+    locked: 0
+  - name: Hazards
+    uniqueID: 1859181833
+    locked: 0
+  - name: InBetween
+    uniqueID: 2157360947
+    locked: 0
+  - name: Interactables
+    uniqueID: 1472099309
+    locked: 0
+  - name: Bridge
+    uniqueID: 4218244091
+    locked: 0
+  - name: Player
+    uniqueID: 1506711519
+    locked: 0
+  m_RenderingLayers:
+  - Default
